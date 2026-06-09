@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progreso del Tiempo</title>
+    <meta name="description"
+        content="Visualiza en tiempo real el progreso de tu día, semana, mes, trimestre, semestre y año con precisión personalizable.">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <h1 class="app-title" id="app-title-header">Progreso del Tiempo</h1>
+            <div class="header-actions">
+                <button class="btn-theme-toggle" id="btn-theme-toggle" aria-label="Cambiar tema"
+                    title="Cambiar tema claro/oscuro"></button>
+                <button class="btn-toggle-settings" id="btn-toggle-settings"
+                    aria-label="Configurar visualización">Configurar</button>
+            </div>
+        </header>
+
+        <main class="app-main" id="content-area">
+            <!-- Content will be rendered dynamically by JavaScript -->
+        </main>
+    </div>
+
+    <!-- Logic script -->
+    <script src="app.js"></script>
+</body>
+
+</html>
